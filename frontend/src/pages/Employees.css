@@ -1,0 +1,12 @@
+.employees .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.employees h1 { font-size: 1.75rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.modal-wide { min-width: 480px; }
+.form-group select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-primary);
+}
